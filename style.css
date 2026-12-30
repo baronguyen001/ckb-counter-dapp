@@ -1,0 +1,32 @@
+:root { font-family: system-ui, sans-serif; color-scheme: light dark; --bg: #fafafa; --panel: #fff; --fg: #202329; --muted: #525964; --border: #c6cbd2; --accent: #215bcc; background: var(--bg); color: var(--fg); line-height: 1.55; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 2rem, 48rem); margin: 3rem auto 1.5rem; }
+h1 { font-size: 2rem; margin: .25rem 0; letter-spacing: -.025em; }
+h2 { font-size: 1.15rem; margin: 0 0 .8rem; }
+h3 { font-size: 1rem; margin: 0 0 .6rem; }
+p { margin: .6rem 0; }
+header { margin-bottom: 2rem; }
+header > p, .eyebrow, footer { color: var(--muted); }
+.eyebrow { font-size: .75rem; letter-spacing: .08em; }
+section { border-top: 1px solid var(--border); padding: 1.25rem 0; }
+button, input { font: inherit; max-width: 100%; }
+button { min-height: 44px; border: 1px solid var(--border); border-radius: 4px; padding: .45rem .8rem; background: var(--panel); color: var(--fg); cursor: pointer; }
+button:hover:enabled { border-color: var(--accent); color: var(--accent); }
+button:disabled { opacity: .55; cursor: default; }
+#create, #publish { color: var(--accent); border-color: var(--accent); }
+a { color: var(--accent); text-underline-offset: .15em; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+.actions { display: flex; gap: .6rem; flex-wrap: wrap; margin: .6rem 0; }
+.section-heading { display: flex; justify-content: space-between; align-items: center; gap: .6rem; flex-wrap: wrap; }
+.section-heading h2 { margin: 0; }
+.address, #status, #deployment { overflow-wrap: anywhere; }
+.address, pre { font-family: ui-monospace, monospace; font-size: .85rem; }
+article { border: 1px solid var(--border); border-radius: 4px; padding: 1rem; margin-top: 1rem; background: var(--panel); }
+#deployment { border-left: 3px solid var(--accent); padding: .6rem .9rem; margin: 1rem 0; }
+label { display: block; margin-bottom: .5rem; }
+input[type=file] { width: 100%; padding: .5rem 0; }
+pre { white-space: pre-wrap; overflow-wrap: anywhere; background: var(--panel); border: 1px solid var(--border); padding: .8rem; min-height: 3rem; }
+footer { border-top: 1px solid var(--border); margin-top: 1.5rem; padding-top: 1rem; font-size: .8rem; }
+@media (prefers-color-scheme: dark) { :root { --bg: #17191d; --panel: #202328; --fg: #edf0f4; --muted: #aeb7c4; --border: #505762; --accent: #9dbbff; } }
+@media (max-width: 400px) { main { margin-top: 1.5rem; } }
