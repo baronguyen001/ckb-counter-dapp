@@ -44965,17 +44965,17 @@ var deployment_testnet_default = {
     codeHash: "0x3e9b6bead927bef62fcb56f0c79f4fbd1b739f32dd222beac10d346f2918bed7",
     hashType: "type",
     cellDep: {
-      outPoint: {
-        txHash: "0x756fdaf0d1ba1d2e03dc13c71c967b24021bc054893a766ccee6879c468892d2",
-        index: 0
-      },
+      outPoint: { txHash: "0x756fdaf0d1ba1d2e03dc13c71c967b24021bc054893a766ccee6879c468892d2", index: 0 },
       depType: "code"
     }
   },
   counter: {
-    codeHash: null,
-    hashType: null,
-    cellDep: null
+    codeHash: "0x7243d2cfb577e43ca83e430e47fbfb117677f5fbf3c5ffc94744286394af38db",
+    hashType: "data1",
+    cellDep: {
+      outPoint: { txHash: "0x732c574dcd2a39707dc54e77025119b1513f9fbfc0df64a15c22ff78697f489d", index: 0 },
+      depType: "code"
+    }
   }
 };
 
