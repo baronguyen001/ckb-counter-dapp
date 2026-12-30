@@ -4,7 +4,9 @@ A counter you own on Nervos CKB: a type script that only lets the number go up b
 
 It is a learning project. It shows the parts most CKB apps need: a unique id for each cell, a rule checked by a type script, and transactions that a wallet can sign.
 
-**Status:** tested on a local devnet. Not deployed on testnet yet.
+**Page:** https://baronguyen001.github.io/ckb-counter-dapp/
+
+**Status:** tested on a local devnet. Not deployed on testnet yet, so the page has its actions turned off.
 
 ## How it works
 
@@ -63,6 +65,10 @@ The JSON file comes from `offckb system-scripts`. The script creates a random wa
 - `web/src/counter.ts`: builds the transactions, no UI code
 - `web/src/main.ts`: the page
 - `web/deploy.html`: maintainer page that publishes the contract from a wallet
+
+## Wallet window stays blank
+
+Popup blocker extensions can break the wallet window. Turn them off for the page and try again.
 
 ## Limits
 
