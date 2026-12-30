@@ -12,8 +12,8 @@ pnpm run dev
 The local development URL is http://127.0.0.1:5178. No wallet is connected until
 the user selects one. All chain access uses CCC's public testnet client.
 
-The counter fields in `src/deployment.testnet.json` are intentionally null.
-The app disables transactions until all counter deployment fields are filled.
+`src/deployment.testnet.json` points to the contract on testnet. If `counter` is
+set to null, the app turns its transactions off.
 
 ## Maintainer publishing
 

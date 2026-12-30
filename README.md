@@ -6,7 +6,7 @@ It is a learning project. It shows the parts most CKB apps need: a unique id for
 
 **Page:** https://baronguyen001.github.io/ckb-counter-dapp/
 
-**Status:** tested on a local devnet. Not deployed on testnet yet, so the page has its actions turned off.
+**Status:** live on CKB testnet. The contract is output 0 of transaction [`0x732c574d…489d`](https://pudge.explorer.nervos.org/transaction/0x732c574dcd2a39707dc54e77025119b1513f9fbfc0df64a15c22ff78697f489d).
 
 ## How it works
 

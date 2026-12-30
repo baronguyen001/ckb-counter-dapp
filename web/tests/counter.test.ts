@@ -213,7 +213,8 @@ test('builders reject a foreign deployment and non-testnet client', async () => 
 });
 
 test('deployment configuration stays disabled until counter deployment is supplied', () => {
-  assert.equal(readDeployment(config), undefined);
+  assert.equal(readDeployment({ ...config, counter: null }), undefined);
+  assert.ok(readDeployment(config));
   assert.ok(readDeployment(deployment));
   assert.throws(() => readDeployment({ ...deployment, network: 'mainnet' }), /Wrong network/);
   assert.throws(() => readDeployment({ ...deployment, counter: { ...deployment.counter, codeHash: '0x12' } }), /Invalid/);
